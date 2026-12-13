@@ -23,7 +23,7 @@ export function Header() {
   return (
     <header className="header">
       <div className="brand">
-        <div className="brand-logo" aria-label="Логотип НТЭК">НТЭК</div>
+        <a className="brand-logo" href="#home" aria-label="НТЭК — на главную">НТЭК</a>
         <div className="brand-text">
           <h1>Энергосистема АО «НТЭК»</h1>
           <span>Информационная система СДТУ</span>
