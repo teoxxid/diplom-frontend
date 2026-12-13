@@ -21,7 +21,12 @@ export function HomePage({ onNavigate }: { onNavigate: (id: string) => void }) {
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 {section.icon === 'table' ? <><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M10 9v11"/></> : section.icon === 'network' ? <><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5H5v5M12 12h7v5"/></> : section.icon === 'chart' ? <path d="M3 3v18h18M6 15l5-6 4 3 6-7"/> : <><path d="M12 3 2 21h20L12 3Z M12 9v5"/><circle cx="12" cy="17" r=".5"/></>}
               </svg>
-              <span className="workspace-tile-title">{section.title}<span aria-hidden="true">↗</span></span>
+              <span className="workspace-tile-title">
+                {section.title}
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#64748b" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" style={{ flexShrink: 0 }}>
+                  <path d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </span>
               <span className="workspace-tile-description">{section.description}</span>
             </button>
           ))}
