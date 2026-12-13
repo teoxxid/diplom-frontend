@@ -114,7 +114,7 @@ export function TablePage({ id, title }: TablePageProps) {
                   <td className="parameter-name">{row.name}</td>
                   <td><span className="kind-badge">{row.kind}</span></td>
                   <td className={`value-cell ${row.quality === 'invalid' ? 'text-invalid' : row.kind === 'ТС' && row.value === 0 ? 'value-off' : ''}`}>{formatValue(row)}</td>
-                  <td><span className={`quality-badge quality-${row.quality}`}>{qualityText[row.quality]}</span></td>
+                  <td>{qualityText[row.quality]}</td>
                   <td className="mono">{row.measuredAt}</td>
                 </tr>
               ))}
