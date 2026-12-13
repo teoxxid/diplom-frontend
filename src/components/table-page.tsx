@@ -112,7 +112,7 @@ export function TablePage({ id, title }: TablePageProps) {
                 <tr key={`${row.source}-${row.id}`}>
                   <td className="mono">{row.id}</td><td>{row.source}</td>
                   <td className="parameter-name">{row.name}</td>
-                  <td><span className="kind-badge">{row.kind}</span></td>
+                  <td>{row.kind}</td>
                   <td className={`value-cell ${row.quality === 'invalid' ? 'text-invalid' : row.kind === 'ТС' && row.value === 0 ? 'value-off' : ''}`}>{formatValue(row)}</td>
                   <td>{qualityText[row.quality]}</td>
                   <td className="mono">{row.measuredAt}</td>
